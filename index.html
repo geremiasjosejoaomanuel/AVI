@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVI · Academia Virtual Internacional</title>
+<meta name="claude:search" content="Academia online com um curso de Python em português: oito aulas, editor de código que corre no próprio navegador, exercícios corrigidos na hora, avaliação final e certificado com assinatura digital e código QR. Inclui página para verificar certificados e funciona sem Internet quando instalada. Catálogo mundial com 23 cursos gratuitos do MIT, Harvard, Stanford, Oxford, Yale e Cambridge, com trilhas de estudo, filtros e guia em português. Agente de pesquisa académica que procura só trabalhos das grandes universidades e organiza as fontes em introdução, desenvolvimento e conclusão, com referências APA, ABNT e NP 405.">
+<meta name="description" content="AVI, Academia Virtual Internacional: curso de Python em português, exercícios corrigidos na hora, funciona sem Internet e certificado com assinatura digital.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A1F44">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AVI">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/avi.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar para o conteúdo</a>
+<header class="avhd"><div class="w"><a class="bd" href="#avi"><img src="img/logo-avi-s.webp" alt="AVI" width="240" height="151"><span>Academia Virtual Internacional</span></a><nav class="avhn" aria-label="Principal"><a href="#avi-demo" data-t="curso">Curso</a><a href="#pesquisa" data-t="pq">Agente<span class="nl"> de pesquisa</span></a><a href="#catalogo" data-t="cat">Catálogo<span class="nl"> mundial</span></a><a href="#verificar" data-t="ver">Verificar<span class="nl"> certificado</span></a><button type="button" id="avhinst" class="avhi" data-inst="1" hidden>Instalar</button></nav><div class="lg" role="group" aria-label="Idioma"><button type="button" data-lg="pt" aria-pressed="true">PT</button><button type="button" data-lg="en" aria-pressed="false">EN</button></div></div></header>
+<main id="main"><section id="avi" class="view on" aria-label="AVI"></section><section id="pesquisa" class="view" aria-label="Agente de pesquisa"></section><section id="catalogo" class="view" aria-label="Catálogo mundial"></section><section id="verificar" class="view" aria-label="Verificar certificado"></section></main>
+<footer class="avft"><div class="w">© 2026 AVI · Academia Virtual Internacional · Um projeto da KONEKTOS</div></footer>
+<script>
+var KLGS='avi-lg';
+window.KLG=(function(){try{var s=localStorage.getItem(KLGS);if(s)return s}catch(e){}return (navigator.language||'pt').slice(0,2)==='en'?'en':'pt'})();
+function setLg(l){window.KLG=l;try{localStorage.setItem(KLGS,l)}catch(e){}document.documentElement.lang=l==='en'?'en':'pt';document.querySelectorAll('[data-lg]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lg')===l)});var E=l==='en';
+document.querySelector('.avft .w').textContent='© 2026 AVI · '+(E?'International Virtual Academy · A KONEKTOS project':'Academia Virtual Internacional · Um projeto da KONEKTOS');document.querySelector('.bd span').textContent=E?'International Virtual Academy':'Academia Virtual Internacional';document.querySelector('.lg').setAttribute('aria-label',E?'Language':'Idioma');
+document.querySelector('[data-t=curso]').textContent=E?'Course':'Curso';document.querySelector('[data-t=ver]').innerHTML=E?'Verify<span class="nl"> certificate</span>':'Verificar<span class="nl"> certificado</span>';document.querySelector('[data-t=pq]').innerHTML=E?'Research<span class="nl"> agent</span>':'Agente<span class="nl"> de pesquisa</span>';document.getElementById('pesquisa').setAttribute('aria-label',E?'Research agent':'Agente de pesquisa');document.querySelector('[data-t=cat]').innerHTML=E?'<span class="nl">World </span>catalogue':'Catálogo<span class="nl"> mundial</span>';document.getElementById('catalogo').setAttribute('aria-label',E?'World catalogue':'Catálogo mundial');document.querySelector('.skip').textContent=E?'Skip to content':'Saltar para o conteúdo';
+document.getElementById('verificar').setAttribute('aria-label',E?'Verify certificate':'Verificar certificado');document.querySelector('.avhn').setAttribute('aria-label',E?'Main':'Principal');dispatchEvent(new Event('kxlang'))}
+document.querySelectorAll('[data-lg]').forEach(function(b){b.addEventListener('click',function(){setLg(b.getAttribute('data-lg'))})});
+</script>
+<script src="js/chaves.js"></script>
+<script src="js/cert.js"></script>
+<script src="js/curso.js"></script>
+<script src="js/py.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/termos.js"></script>
+<script src="js/pesquisa.js"></script>
+<script src="js/app.js"></script>
+<script>setLg(window.KLG)</script>
+</body>
+</html>
